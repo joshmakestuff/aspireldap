@@ -6,10 +6,10 @@
 
   <!-- Aspire -->
   <ItemGroup>
-    <PackageVersion Include="Aspire.Hosting" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Testing" Version="17.0.0" />
+    <PackageVersion Include="Aspire.Hosting" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Testing" Version="17.0.1" />
   </ItemGroup>
 
   <!-- OpenTelemetry -->
@@ -19,9 +19,9 @@
 
   <!-- LDIF (RFC 2849) reading/writing + fake directory data generation -->
   <ItemGroup>
-    <PackageVersion Include="LdifDotNet" Version="0.8.0" />
-    <PackageVersion Include="LdifDotNet.Generator" Version="0.8.0" />
-    <PackageVersion Include="LdifDotNet.Schema" Version="0.8.0" />
+    <PackageVersion Include="LdifDotNet" Version="0.8.1" />
+    <PackageVersion Include="LdifDotNet.Generator" Version="0.8.1" />
+    <PackageVersion Include="LdifDotNet.Schema" Version="0.8.1" />
   </ItemGroup>
 
   <!-- Microsoft.Extensions / runtime — keep these versions aligned. -->
@@ -39,14 +39,14 @@
   <!-- Build / packaging -->
   <ItemGroup>
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.100" />
-    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.341" />
+    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.350" />
   </ItemGroup>
 
   <!-- Test -->
   <ItemGroup>
     <!-- Direct reference only to lift bunit's transitive AngleSharp above the advisory
          GHSA-pgww-w46g-26qg range. -->
-    <PackageVersion Include="AngleSharp" Version="1.10.5" />
+    <PackageVersion Include="AngleSharp" Version="1.11.1" />
     <PackageVersion Include="bunit" Version="2.15.2" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
