@@ -6,7 +6,7 @@
 
   <!-- Aspire -->
   <ItemGroup>
-    <PackageVersion Include="Aspire.Hosting" Version="17.0.0" />
+    <PackageVersion Include="Aspire.Hosting" Version="17.0.1" />
     <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.0" />
     <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.0" />
     <PackageVersion Include="Aspire.Hosting.Testing" Version="17.0.0" />
@@ -19,27 +19,27 @@
 
   <!-- LDIF (RFC 2849) reading/writing + fake directory data generation -->
   <ItemGroup>
-    <PackageVersion Include="LdifDotNet" Version="0.8.0" />
-    <PackageVersion Include="LdifDotNet.Generator" Version="0.8.0" />
+    <PackageVersion Include="LdifDotNet" Version="0.8.1" />
+    <PackageVersion Include="LdifDotNet.Generator" Version="0.8.1" />
     <PackageVersion Include="LdifDotNet.Schema" Version="0.8.0" />
   </ItemGroup>
 
   <!-- Microsoft.Extensions / runtime — keep these versions aligned. -->
   <ItemGroup>
-    <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
-    <PackageVersion Include="System.DirectoryServices.Protocols" Version="11.0.0" />
+    <PackageVersion Include="System.DirectoryServices.Protocols" Version="11.0.1" />
   </ItemGroup>
 
   <!-- Build / packaging -->
   <ItemGroup>
-    <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.100" />
-    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.341" />
+    <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.101" />
+    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.350" />
   </ItemGroup>
 
   <!-- Test -->
